@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Next Step CVs</title>
+  <style>
+    /* ---------- BASIC RESET ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f8f9fb;
+      color: #222;
+      overflow-x: hidden;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      width: 100%;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header img {
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #0072ff;
+      transition: all 0.3s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      color: #0072ff;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    /* ---------- HERO SECTION ---------- */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 550px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      background: url('banner.jpg') no-repeat center center/cover;
+      overflow: hidden;
+    }
+
+    /* Overlay effect for text readability */
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.45);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 20px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.3;
+      animation: slideInDown 1.2s ease;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      margin-top: 12px;
+      max-width: 350px;
+      margin-left: auto;
+      margin-right: auto;
+      animation: slideInUp 1.2s ease;
+    }
+
+    .hero button {
+      margin-top: 25px;
+      background: #ffffff;
+      color: #0072ff;
+      border: none;
+      padding: 12px 28px;
+      font-size: 1rem;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 10px rgba(255,255,255,0.4);
+      animation: fadeIn 1.8s ease;
+    }
+
+    .hero button:hover {
+      background: #0072ff;
+      color: white;
+      transform: scale(1.05);
+      box-shadow: 0 0 18px rgba(255,255,255,0.6);
+    }
+
+    /* ---------- ANIMATIONS ---------- */
+    @keyframes slideInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* ---------- RESPONSIVE DESIGN ---------- */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.3rem;
+      }
+
+      header img {
+        width: 55px;
+        height: 55px;
+      }
+
+      .hero {
+        height: 480px;
+      }
+
+      .hero h2 {
+        font-size: 1.7rem;
+      }
+
+      .hero p {
+        font-size: 0.95rem;
+      }
+
+      .hero button {
+        padding: 10px 22px;
+        font-size: 0.9rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        height: 450px;
+      }
+
+      .hero h2 {
+        font-size: 1.5rem;
+      }
+
+      .hero p {
+        font-size: 0.9rem;
+      }
+
+      .hero button {
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ---------- HEADER ---------- -->
+  <header>
+    <img src="logo.jpg" alt="Next Step CVs Logo">
+    <h1>Next Step CVs</h1>
+  </header>
+
+  <!-- ---------- HERO SECTION ---------- -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Step Into Your Next Opportunity 🚀</h2>
+      <p>Crafting professional CVs that speak for your skills and success.</p>
+      <button>Explore CV Samples</button>
+    </div>
+  </section>
+
+</body>
+</html>
+<!-- ---------- POSTER / ADVERTISEMENT SECTION ---------- -->
+  <section class="poster-section">
+    <h2 class="section-title">Our Promotion</h2>
+    <div class="poster-container">
+      <img src="poster.jpg" alt="Next Step CVs Advertisement Poster">
+    </div>
+  </section>
+
+  <!-- ---------- CV SAMPLES SECTION ---------- -->
+  <section class="cv-section">
+    <h2 class="section-title">Our CV Samples</h2>
+    <p class="cv-subtitle">See the quality that speaks for itself.</p>
+
+    <div class="cv-grid">
+      <a href="cv1.pdf" target="_blank" class="cv-card">CV Sample 1</a>
+      <a href="cv2.pdf" target="_blank" class="cv-card">CV Sample 2</a>
+      <a href="cv3.pdf" target="_blank" class="cv-card">CV Sample 3</a>
+      <a href="cv4.pdf" target="_blank" class="cv-card">CV Sample 4</a>
+      <a href="cv5.pdf" target="_blank" class="cv-card">CV Sample 5</a>
+    </div>
+  </section>
+
+  <!-- ---------- STYLES FOR POSTER + CV SECTIONS ---------- -->
+  <style>
+    /* ---------- POSTER SECTION ---------- */
+    .poster-section {
+      background: #ffffff;
+      padding: 60px 20px 40px;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .poster-section .section-title {
+      font-size: 1.6rem;
+      color: #0072ff;
+      font-weight: 700;
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    .poster-section .poster-container img {
+      width: 90%;
+      max-width: 400px;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+      transition: all 0.4s ease;
+    }
+
+    .poster-section .poster-container img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+    }
+
+    /* ---------- CV SAMPLES SECTION ---------- */
+    .cv-section {
+      background: linear-gradient(135deg, #0072ff, #00c6ff);
+      color: white;
+      padding: 60px 20px 80px;
+      text-align: center;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    .cv-section .section-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .cv-section .cv-subtitle {
+      font-size: 1rem;
+      margin-bottom: 30px;
+      opacity: 0.9;
+    }
+
+    .cv-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 15px;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    .cv-card {
+      background: white;
+      color: #0072ff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 15px 0;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      transition: all 0.3s ease;
+      display: block;
+      animation: fadeIn 1s ease;
+    }
+
+    .cv-card:hover {
+      background: #ffffffcc;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(255,255,255,0.3);
+    }
+
+    @media (max-width: 480px) {
+      .poster-section .section-title,
+      .cv-section .section-title {
+        font-size: 1.4rem;
+      }
+      .cv-card {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+  <!-- ====== ABOUT SECTION ====== -->
+<section class="about" id="about">
+  <h2>About Us</h2>
+  <div class="about-content">
+    <p>
+      <strong>Next Step CVs</strong> aapka career growth partner hai. 
+      Hum professionally designed, modern aur result-oriented CVs banate hain 
+      jo recruiters ke samne aapko highlight karte hain. 💼
+    </p>
+
+    <ul class="about-list">
+      <li>✅ Professionally Designed CVs</li>
+      <li>✅ 100% Customized According to Your Career Goals</li>
+      <li>✅ Fast Delivery & Affordable Pricing</li>
+      <li>✅ Trusted by Hundreds of Clients</li>
+      <li>✅ Your Next Step Towards Success!</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ====== ADVERTISEMENT POSTER SECTION ====== -->
+<section class="poster" id="poster">
+  <h2>Our Advertisement</h2>
+  <div class="poster-content">
+    <img src="poster.jpg" alt="Advertisement Poster" class="poster-img">
+    <p class="poster-tagline">
+      Powerful CVs that speak for you — attract recruiters, land interviews, and take your <b>Next Step</b> towards success!
+    </p>
+  </div>
+</section>
+
+<style>
+/* ===== ABOUT SECTION STYLE ===== */
+.about {
+  background: #f8f9fa;
+  text-align: center;
+  padding: 60px 25px;
+  animation: fadeInUp 1.5s ease;
+}
+.about h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #333;
+}
+.about-content p {
+  max-width: 600px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+  color: #555;
+}
+.about-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 500px;
+  text-align: left;
+}
+.about-list li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ===== POSTER SECTION STYLE ===== */
+.poster {
+  background: white;
+  text-align: center;
+  padding: 60px 25px;
+  animation: fadeIn 1.2s ease-in;
+}
+.poster h2 {
+  font-size: 26px;
+  color: #333;
+  margin-bottom: 20px;
+}
+.poster-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+.poster-img {
+  width: 90%;
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease;
+}
+.poster-img:hover {
+  transform: scale(1.03);
+}
+.poster-tagline {
+  max-width: 500px;
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+</style>
+<!-- ====== CV SAMPLES SECTION ====== -->
+<section class="samples" id="samples">
+  <h2>Our CV Samples</h2>
+  <p class="sample-subtitle">
+    Check out some of the professional CVs we’ve created for our clients 👇
+  </p>
+
+  <div class="sample-grid">
+    <div class="sample-card">
+      <a href="cv1.pdf" target="_blank">
+        <img src="cv1.jpg" alt="CV Sample 1">
+      </a>
+      <p>CV Sample 1</p>
+      <a href="cv1.pdf" target="_blank" class="btn">View Full CV</a>
+    </div>
+
+    <div class="sample-card">
+      <a href="cv2.pdf" target="_blank">
+        <img src="cv2.jpg" alt="CV Sample 2">
+      </a>
+      <p>CV Sample 2</p>
+      <a href="cv2.pdf" target="_blank" class="btn">View Full CV</a>
+    </div>
+
+    <div class="sample-card">
+      <a href="cv3.pdf" target="_blank">
+        <img src="cv3.jpg" alt="CV Sample 3">
+      </a>
+      <p>CV Sample 3</p>
+      <a href="cv3.pdf" target="_blank" class="btn">View Full CV</a>
+    </div>
+
+    <div class="sample-card">
+      <a href="cv4.pdf" target="_blank">
+        <img src="cv4.jpg" alt="CV Sample 4">
+      </a>
+      <p>CV Sample 4</p>
+      <a href="cv4.pdf" target="_blank" class="btn">View Full CV</a>
+    </div>
+
+    <div class="sample-card">
+      <a href="cv5.pdf" target="_blank">
+        <img src="cv5.jpg" alt="CV Sample 5">
+      </a>
+      <p>CV Sample 5</p>
+      <a href="cv5.pdf" target="_blank" class="btn">View Full CV</a>
+    </div>
+  </div>
+</section>
+
+<style>
+/* ===== CV SAMPLES SECTION STYLE ===== */
+.samples {
+  background: #f9f9f9;
+  padding: 60px 20px;
+  text-align: center;
+  animation: slideUp 1.5s ease;
+}
+
+.samples h2 {
+  font-size: 26px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.sample-subtitle {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+.sample-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-content: center;
+  align-items: start;
+}
+
+.sample-card {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sample-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+.sample-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.sample-card p {
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.sample-card .btn {
+  display: inline-block;
+  background: #007bff;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.sample-card .btn:hover {
+  background: #0056b3;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(60px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+<!-- ====== CONTACT SECTION ====== -->
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p class="contact-subtitle">We’re always ready to help you build a professional CV that stands out!</p>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <div class="icon-box">📞</div>
+      <h3>WhatsApp</h3>
+      <p>Get in touch instantly</p>
+      <a href="https://wa.me/923474669836" target="_blank" class="contact-btn">+92 347 4669836</a>
+    </div>
+
+    <div class="contact-card">
+      <div class="icon-box">📧</div>
+      <h3>Email Us</h3>
+      <p>Send your CV or inquiry</p>
+      <a href="mailto:nextstepscv001@gmail.com" class="contact-btn">nextstepscv001@gmail.com</a>
+    </div>
+
+    <div class="contact-card">
+      <div class="icon-box">🌐</div>
+      <h3>Facebook Page</h3>
+      <p>Follow us for updates</p>
+      <a href="https://www.facebook.com/share/1BmhQXsGYV/" target="_blank" class="contact-btn">Visit Our Page</a>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+  <p>“It's Time To <strong>Take</strong> Your Next Step Towards Success”</p>
+  <p class="credit">© 2025 Next Step CVs | All Rights Reserved</p>
+</footer>
+
+<style>
+/* ===== CONTACT SECTION STYLE ===== */
+.contact {
+  background: #ffffff;
+  text-align: center;
+  padding: 70px 20px;
+  animation: fadeInUp 1.3s ease;
+}
+
+.contact h2 {
+  font-size: 28px;
+  color: #222;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.contact-subtitle {
+  color: #666;
+  margin-bottom: 40px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.contact-card {
+  background: linear-gradient(145deg, #f8f8f8, #ffffff);
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 25px 15px;
+  transition: all 0.4s ease;
+  width: 90%;
+  max-width: 320px;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.icon-box {
+  font-size: 32px;
+  background: #007bff;
+  color: #fff;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px auto;
+  box-shadow: 0 5px 10px rgba(0,123,255,0.4);
+}
+
+.contact-card h3 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.contact-card p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.contact-btn {
+  display: inline-block;
+  background: #007bff;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #0056b3;
+}
+
+/* ===== FOOTER STYLE ===== */
+.footer {
+  background: #f0f0f0;
+  text-align: center;
+  padding: 30px 10px;
+  font-size: 14px;
+  color: #333;
+  border-top: 2px solid #ddd;
+  animation: fadeIn 1.2s ease;
+}
+
+.footer p {
+  margin: 6px 0;
+}
+
+.footer strong {
+  color: #007bff;
+}
+
+.footer .credit {
+  font-size: 12px;
+  color: #666;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+</style>
